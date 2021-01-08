@@ -2,7 +2,9 @@
 
 ### característcas
 
-API REST Spring Boot REST API. O serviço de pagamento possui um serviço que os demais módulos devem consumir.Tem por  objetivo desenvolver uma aplicação com as formas de pagamento boleto ou cartão.
+Spring Boot REST API. O serviço de pagamento possui um serviço que os demais módulos devem consumir.Tem por  objetivo desenvolver uma aplicação com as formas de pagamento boleto ou cartão.
+
+**link para acesso a aplicação:**  https://projeto-pag-web.herokuapp.com/
 
 ### Descrição
 
