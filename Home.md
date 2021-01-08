@@ -12,7 +12,8 @@ Spring Boot REST API. O serviço de pagamento possui um serviço que os demais m
 
 **2-** Após fazer login o sistema gerará um token.
 
-**3-** O Cliente com o token gerado poderá passar os dados da compra como o valor, data e o id do usuário. Não esquecer de passar a autenticação e  origem no  Headers no mesmo método de gerar o link.
+**3-** O Cliente com o token gerado poderá passar os dados da compra como o valor, data e o id do usuário. Na mesma requisição em Headers informar a origem e a autenticação token gerada ao fazer login.
+
 
 **4-** Após passados os dados do requisito 3  acima gerará um link onde o usuário poderá copiar e colar no broswer para entar na tela de compra. 
 
