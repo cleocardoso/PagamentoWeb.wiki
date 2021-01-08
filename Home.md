@@ -4,7 +4,7 @@
 
 Spring Boot REST API. O serviço de pagamento possui um serviço que os demais módulos devem consumir.Tem por  objetivo desenvolver uma aplicação com as formas de pagamento boleto ou cartão.
 
-**link para acesso a aplicação:**  https://projeto-pag-web.herokuapp.com/
+**link para acesso a aplicação Web:**  https://projeto-pag-web.herokuapp.com/
 
 ### Descrição
 
@@ -19,7 +19,7 @@ Spring Boot REST API. O serviço de pagamento possui um serviço que os demais m
 
 **Imagens com os Serviços realizados com O Postman.**
 
-caminho para passar as informações no Postman: https://projeto-pag-api.herokuapp.com/
+Caminho para passar as informações no Postman: https://projeto-pag-api.herokuapp.com/
 
 Login com a requisição POST
 
@@ -38,7 +38,7 @@ Tela de compra que o usuário irá acessar através do link após enviar os dado
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Compra.png)
 
 
-**Caminhos:**
+**Caminhos da api Passados no Postman:**
 
 POST   https://projeto-pag-api.herokuapp.com/api/usuarios/login    Login
 
