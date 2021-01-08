@@ -14,7 +14,21 @@ API REST Spring Boot REST API. O serviço de pagamento possui um serviço que os
 
 **4-** Após passados os dados do requisito 3  acima gerará um link onde o usuário poderá copiar e colar no broswer para entar na tela de compra. 
 
-Imagens com os Serviços realizados com O Postman.
+**Imagens com os Serviços realizados com O Postman.**
+
+
+Login com a requisição POST
+
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/LOGINn.jpeg)
+
+
+Dados passados para realizar a compra.
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/DADOS.jpeg)
+
+Passando Authenticação e origem no Headers para gerar o link de acesso a tela Compra.
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/GERARLINK.jpeg)
+
+
 
 
   
