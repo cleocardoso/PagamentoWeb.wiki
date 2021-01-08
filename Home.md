@@ -25,6 +25,9 @@ Login com a requisição POST
 
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/LOGINn.jpeg)
 
+Se os dados forem passados corretamente retornará ao status 200.
+
+Se os dados forem passados incorretos retornará ao status 404.
 
 Dados passados para realizar a compra com a requisição POST.
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/DADOS.jpeg)
@@ -32,6 +35,9 @@ Dados passados para realizar a compra com a requisição POST.
 Passando Authenticação e origem no Headers para gerar o link de acesso a tela Compra.
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/GERARLINK.jpeg)
 
+Se os dados forem passados corretamente retornará ao status 200.
+
+Se os dados forem passados incorretos retornará ao status 404.
 
 Tela de compra que o usuário irá acessar através do link após enviar os dados necessários e fazer o consumo dos serviços. Informando a quantidade de itens escohidos.
 
