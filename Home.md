@@ -1,0 +1,20 @@
+## Módulo Pagamento
+
+### característcas
+
+API REST Spring Boot REST API. O serviço de pagamento possui um serviço que os demais módulos devem consumir.Tem por  objetivo desenvolver uma aplicação com as formas de pagamento boleto ou cartão.
+
+### Descrição
+
+**1-** O Cliente poderá fazer login no sistema passando os dados por parâmetros, como email e senha.
+
+**2-** Após fazer login o sistema gerará um token.
+
+**3-** O Cliente com o token gerado poderá passar os dados da compra como o valor, data e o id do usuário. Não esquecer de passar a autenticação e  origem no Headers no mesmo método de gerar o link.
+
+**4-** Após passados os dados do requisito 3  acima gerará um link onde o usuário poderá copiar e colar no broswer para entar na tela de compra. 
+
+Imagens com os Serviços realizados com O Postman.
+
+
+  
