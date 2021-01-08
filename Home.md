@@ -31,7 +31,9 @@ Dados passados para realizar a compra com a requisição POST.
 Passando Authenticação e origem no Headers para gerar o link de acesso a tela Compra.
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/GERARLINK.jpeg)
 
-Tela de compra que o usuário irá acessar através do link após enviar os dados necessários e fazer o consumo dos serviços.
+
+Tela de compra que o usuário irá acessar através do link após enviar os dados necessários e fazer o consumo dos serviços. Informando a quantidade de itens escohidos.
+
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Compra.png)
 
 
