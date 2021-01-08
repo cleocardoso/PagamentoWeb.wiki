@@ -40,6 +40,7 @@ Tela de compra que o usuário irá acessar através do link após enviar os dado
 
 **Caminhos:**
 
-POST   https://projeto-pag-api.herokuapp.com/api/usuarios/login  Login
+POST   https://projeto-pag-api.herokuapp.com/api/usuarios/login    Login
+
 POST  https://projeto-pag-api.herokuapp.com/api/compras/gerarLink  Gerar Link de acesso a tela compra.
   
