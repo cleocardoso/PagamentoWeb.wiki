@@ -21,32 +21,45 @@ Spring Boot REST API. O serviço de pagamento possui um serviço que os demais m
 
 Caminho para passar as informações no Postman: https://projeto-pag-api.herokuapp.com/
 
-Login com a requisição POST
+Login  utilizando Postman com a requisição Post,  passando por parâmetros email e senha. Mostrado como resposta os dados do usuário cadastrado e o token gerado após as informações dos dados.
+
+Se os dados forem passados corretamente retornará ao status 200.
+
+Se os dados forem passados incorretos retornará ao status de erro 404.
+
 
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/LOGINn.jpeg)
 
+
+Autenticação para gerar link da tela de compras em uma requisição Post, passando a origem de destino  e a autenticação token  no Headers. A origem de onde veio a requisição é obrigatória e a autenticação token, passada com a palavra  Bearer  na frente do token gerado.
 Se os dados forem passados corretamente retornará ao status 200.
 
-Se os dados forem passados incorretos retornará ao status 404.
+Se os dados forem passados incorretos retornará ao status de erro 404.
 
-Dados passados para realizar a compra com a requisição POST.
-![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/DADOS.jpeg)
-
-Passando Authenticação e origem no Headers para gerar o link de acesso a tela Compra.
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/GERARLINK.jpeg)
 
+
+No mesmo método gerar link na requisição Post, informa por parâmetros o valor, data e o id do usuário que fez a autenticação.  Se os dados forem passados corretamente ao enviar a requisição ele retornará a uma resposta com o link da página de compra web.
 Se os dados forem passados corretamente retornará ao status 200.
 
-Se os dados forem passados incorretos retornará ao status 404.
+Se os dados forem passados incorretos retornará ao status de erro 404.
 
-Tela de compra que o usuário irá acessar através do link após enviar os dados necessários e fazer o consumo dos serviços. Informando a quantidade de itens escohidos.
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/DADOS.jpeg)
+
+
+Após passar os dados corretamente o link é gerado, e pode ser copiado e colado no browser,  feito isso o usuário entrará na tela de compra onde recebemos o valor e informamos a quantidade desejada do que foi comprado e escolher a forma de pagamento desejada pelo usuário boleto ou cartão. 
+A tela de compra poderá ser acessada através do link após o usuário enviar os dados necessários e fazer o consumo dos serviços de compra. Informando a quantidade de itens, a tela mostra o valor unitário e o valor total de acordo com a quantidade escolhida. E mostra a opção de escolha de pagamento via boleto ou cartão.
 
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Compra.png)
 
 
 **Caminhos da api Passados no Postman:**
 
+POST   https://projeto-pag-api.herokuapp.com/api/usuarios/save  Salavando Novo Usuário
+
 POST   https://projeto-pag-api.herokuapp.com/api/usuarios/login    Login
 
-POST  https://projeto-pag-api.herokuapp.com/api/compras/gerarLink  Gerar Link de acesso a tela compra.
+POST   https://projeto-pag-api.herokuapp.com/api/compras/gerarLink  Gerar Link de acesso a tela compra.
+
+
   
