@@ -17,7 +17,7 @@ Spring Boot REST API. O serviço de pagamento possui um serviço que os demais m
 
 **4-** Após passados os dados do requisito 3  acima gerará um link onde o usuário poderá copiar e colar no broswer para entar na tela de compra. 
 
-**Serviços realizados com O Postman.**
+**Serviços realizados com o Postman.**
 
 Caminho para passar as informações no Postman: https://projeto-pag-api.herokuapp.com/
 
@@ -56,7 +56,7 @@ A tela de compra poderá ser acessada através do link após o usuário enviar o
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Compra.png)
 
 
-**Caminhos da api Passados no Postman:**
+**Caminhos da api passados no Postman:**
 
 POST   https://projeto-pag-api.herokuapp.com/api/usuarios/save  Salavando Novo Usuário
 
