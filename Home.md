@@ -22,6 +22,14 @@ Spring Boot REST API. O serviço de pagamento possui um serviço que os demais m
 Caminho para passar as informações no Postman: https://projeto-pag-api.herokuapp.com/
 
 
+
+* Podemos criar um novo usuário com a requisição post, passando por parâmetros nome email e senha.
+  Se os dados forem passados corretamente retornará ao status 201.
+  Se os dados forem passados incorretos retornará ao status de erro 500.
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/PAGAE.png)
+
+
+
 * Login  utilizando Postman com a requisição Post,  passando por parâmetros email e senha. Mostrado como resposta os dados do usuário cadastrado e o token gerado após as informações dos dados.
 
    Se os dados forem passados corretamente retornará ao status 200.
