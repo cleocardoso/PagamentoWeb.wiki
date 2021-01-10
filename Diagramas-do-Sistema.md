@@ -15,5 +15,10 @@ Uso.
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Captura%20de%20tela%20de%202021-01-09%2011-08-14.png)
 
 
+**Modelo Lógico**
+
+* O modelo lógico descreve a ilustração gráfica do sistema e como os dados serão armazenados no banco de dados. Representa as informações lógicas do sistema a ser apresentado, suas características e relacionamentos são de acordo com as regras de implementação do sistema.
+
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Captura%20de%20tela%20de%202020-09-29%2011-06-16.png)
 
 
