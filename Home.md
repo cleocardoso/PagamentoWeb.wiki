@@ -32,6 +32,7 @@ Se os dados forem passados incorretos retornará ao status de erro 404.
 
 
 Autenticação para gerar link da tela de compras em uma requisição Post, passando a origem de destino  e a autenticação token  no Headers. A origem de onde veio a requisição é obrigatória e a autenticação token, passada com a palavra  Bearer  na frente do token gerado.
+
 Se os dados forem passados corretamente retornará ao status 200.
 
 Se os dados forem passados incorretos retornará ao status de erro 404.
@@ -40,6 +41,7 @@ Se os dados forem passados incorretos retornará ao status de erro 404.
 
 
 No mesmo método gerar link na requisição Post, informa por parâmetros o valor, data e o id do usuário que fez a autenticação.  Se os dados forem passados corretamente ao enviar a requisição ele retornará a uma resposta com o link da página de compra web.
+
 Se os dados forem passados corretamente retornará ao status 200.
 
 Se os dados forem passados incorretos retornará ao status de erro 404.
