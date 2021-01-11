@@ -2,7 +2,12 @@
 
 ### característcas
 
-Spring Boot REST API. O serviço de pagamento possui um serviço que os demais módulos devem consumir.Tem por  objetivo desenvolver uma aplicação com as formas de pagamento boleto ou cartão.
+O  projeto proposto visou elaborar e desenvolver um software para o módulo de pagamento, o objetivo geral desse projeto é desenvolver uma Api de pagamento para os demais módulos consumirem. O sistema divide-se em duas aplicações distribuídas, uma web e outra api para o consumo de dados. O sistema foi desenvolvido utilizando a plataforma Java EE, JavaScript, API JPA para a persistência de dados, o framework de componentes Model-View-Controller, e o framework spring boot. Para o armazenamento das informações foi utilizado o banco de dados MySQL. Foi utilizado o serviço de hospedagem do Heroku para a hospedagem  da api.
+
+### Apresentação 
+
+O usuário se cadastra no sistema com o nome, email e senha. Faz login no sistema,  escolhe o valor a ser pago e a forma de pagamento cartão ou boleto. Caso a opção escolhida seja cartão, o sistema deve verificar se o número do cartão é válido, e só deve efetivar o pagamento em caso de validado. O módulo de pagamento pode receber solicitações externas para pagamento.  O usuário poderá visualizar as transações que já foram efetuadas por ele, seja no sistema de pagamento, ou seja em outro sistema que utiliza o módulo de pagamento.
+
 
 **link para acesso a aplicação Web:**  https://projeto-pag-web.herokuapp.com/
 
