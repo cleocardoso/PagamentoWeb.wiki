@@ -10,12 +10,16 @@ E utilizamos a arquitetura MVC,  pois é um padrão de arquitetura que organiza 
 
 **Descrição detalhada dos serviços que serão disponibilizados pela aplicação**
 
-Foram  desenvolvidas a  disponibilização de três serviços, um para login e outro para o consumo de dados para realizar a compra. 
+Foram  desenvolvidas a  disponibilização de três serviços na aplicação da Api:
+
 Primeiro serviço o usuário faz o consumo de dados para login, em uma requisição POST, passando por parâmetros o email e senha, e receberá como resposta um objeto gerado, o token para autenticação do usuário. 
 
-O segundo serviço disponibilizado é o de compras que vai gerar link, o usuário irá informar os dados em uma requisição POST  para a realização da compra passando  por parâmetros o valor do pagamento, data e o id do usuário. Na mesma requisição no Headers, informa a origem e a autenticação token gerada ao fazer login.
+O segundo serviço disponibilizado é o de realizar pagamento que vai ser gerado um link, o usuário irá informar os dados em uma requisição POST  para a realização do pagamento passando  por parâmetros o valor do pagamento, data e o id do usuário. Na mesma requisição no Headers, informa a origem e a autenticação token gerada ao fazer login.
 
 O terceiro serviço disponibilizado foi o de salvar um novo usuário  em uma requisição POST, passando por parâmetros o nome, email e senha que vai salvar um novo usuário no banco de dados.
+
+A aplicação web é responsável pela parte web oferecida pelo sistema e por consumir os serviços que a aplicação da api oferece consumindo dados da aplicação api.
+
 
 
 **Funcionalidades do Sistema**
