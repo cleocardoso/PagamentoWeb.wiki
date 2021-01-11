@@ -33,11 +33,11 @@
 
     RNF007: Apenas usuários cadastrados poderão visualizar suas transações.
 
- **Arquitetura de software utilizada **
+ **Arquitetura de software utilizada**
 
 Utilizamos a arquitetura cliente-servidor (Client-server) e a arquitetura MVC (Model-view-controller). A arquitetura cliente-servidor é uma estrutura de aplicação distribuída que distribui as tarefas e cargas de trabalho entre os fornecedores de um recurso ou serviço, designados como servidores, e os requerentes dos serviços, designados como clientes.  Geralmente os clientes e servidores se comunicam através de uma rede de computadores em computadores distintos, mas tanto o cliente quanto o servidor podem residir no mesmo computador.
   
-     O cliente solicita um determinado serviço, através do envio de uma mensagem ao servidor. E o servidor oferece serviços a processos usuários, ou seja, executam a tarefa solicitada e enviam uma resposta ao cliente que se traduz nos dados solicitados.
+O cliente solicita um determinado serviço, através do envio de uma mensagem ao servidor. E o servidor oferece serviços a processos usuários, ou seja, executam a tarefa solicitada e enviam uma resposta ao cliente que se traduz nos dados solicitados.
 
-    E utilizamos a arquitetura MVC,  pois é um padrão de arquitetura que organiza o projeto separando a interface do usuário das regras de negócio.
+E utilizamos a arquitetura MVC,  pois é um padrão de arquitetura que organiza o projeto separando a interface do usuário das regras de negócio.
 
