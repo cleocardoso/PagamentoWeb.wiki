@@ -69,6 +69,26 @@ A tela de compra poderá ser acessada através do link após o usuário enviar o
 ![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/Compra.png)
 
 
+**Tabela com a descrição dos Serviços do Módulo de Pagamento**
+
+NOME | DESCRIÇÃO | TIPO | PARÂMETROS | STATUS DA RESPOSTA
+--------- | ------ | ------- | ------ | --------
+_Login_ | Usuário vai se logar para concluir o pagamento e escolher a forma de pagamento. | POST | Objeto JSON com dois parâmetros: email e senha | Retorna um objeto em formato JSON. | Retorna 200 caso as credenciais sejam válidas. Caso contrário retorna 404.
+_Salvar Pagamento_ | Salvar pagamento do usuário. | POST | Objeto JSON com os parâmetros: valor, data, e id do usuário. Além disso, enviar o token autenticado no header da requisição e a origem. | Retorna um objeto em formato JSON. | Retorna 200 caso o token seja autenticado e válido. Caso contrário retorna 403.
+_Salvar Usuário_ | Salvar usuario no banco de dados para fazer login |POST |Objeto JSON passando os parâmetros de nome, email e senha | Retorna um objeto em formato JSON. | Retorna status 201 se os dados forem passados corretamente, caso não exista no banco, e retorna status 500 ou se o usuário já existir no banco ou dados passados incorretos.
+
+
+
+
+
+
+
+
+
+
+
+
+
 **Caminhos da api passados no Postman:**
 
 POST   https://projeto-pag-api.herokuapp.com/api/usuarios/save  Salavando Novo Usuário
