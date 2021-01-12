@@ -19,6 +19,6 @@ Uso.
 
 * O modelo lógico descreve a ilustração gráfica do sistema e como os dados serão armazenados no banco de dados. Representa as informações lógicas do sistema a ser apresentado, suas características e relacionamentos são de acordo com as regras de implementação do sistema.
 
-![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/ModeloLogico.PNG)
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/LOGICO.png)
 
 
