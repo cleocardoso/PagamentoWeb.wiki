@@ -5,20 +5,20 @@
 cenário principal para demonstrar o comportamento de um sistema ou parte dele, através de interação com o usuário. Para fins de ilustração da visão geral do sistema, em nível alto, faz-se necessário a elaboração do Diagrama de Caso de
 Uso.
 
-![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/trello2.png)
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/CasoDeUso.PNG)
 
 
 **Diagrama Entidade Relacionamento**
 
 * Para fins de ilustração da visão geral do sistema, em nível alto, faz-se necessário a elaboração do Diagrama de Entidade de Relacionamento. Esse diagrama é a representação gráfica do modelo de entidades e relacionamentos usado para representar o modelo conceitual do negócio. Representa de forma abstrata a estrutura que possuirá o banco de dados da aplicação. 
 
-![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/relacional.PNG)
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/ModeloRelacional.PNG)
 
 
 **Modelo Lógico**
 
 * O modelo lógico descreve a ilustração gráfica do sistema e como os dados serão armazenados no banco de dados. Representa as informações lógicas do sistema a ser apresentado, suas características e relacionamentos são de acordo com as regras de implementação do sistema.
 
-![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/LOgico.PNG)
+![](https://github.com/cleocardoso/PagamentoWeb/blob/main/IMAGENS/ModeloLogico.PNG)
 
 
